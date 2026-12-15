@@ -62,7 +62,7 @@ The analysis pipeline follows these main steps:
 8. Calculate consistency statistics across the full set.
 9. Generate an annotated video, graph, JSON report, and CSV report.
 
-> **Note:** The current version is designed primarily for side-view squat analysis.
+NOTE: The current version is designed primarily for side-view squat analysis.
 
 ## Demo
 
@@ -70,7 +70,7 @@ The analysis pipeline follows these main steps:
 
 The analyzer overlays pose landmarks and real-time movement metrics on the input video, including knee angle, hip angle, torso lean, repetition count, and movement stage.
 
-![Annotated squat analysis](assets/squat_analysis_demo.png)
+![Annotated squat analysis] demonstration picture to be continued
 
 ### Knee Angle Tracking
 
