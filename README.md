@@ -70,7 +70,7 @@ NOTE: The current version is designed primarily for side-view squat analysis.
 
 The analyzer overlays pose landmarks and real-time movement metrics on the input video, including knee angle, hip angle, torso lean, repetition count, and movement stage.
 
-![Annotated squat analysis] demonstration picture to be continued
+*Demo visualization will be added after testing with a suitable sample video.*
 
 ### Knee Angle Tracking
 
